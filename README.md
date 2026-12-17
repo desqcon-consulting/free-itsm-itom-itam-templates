@@ -6,7 +6,12 @@ Desqcon is a vendor-neutral consultancy. These files do not depend on any one to
 
 ## What is here
 
-Excel workbooks and checklists covering incident and problem management, ITOM maturity scoring and software vendor audit readiness. Browse the full set of toolkits at [desqcon.com/toolkits](https://desqcon.com/toolkits/).
+| File | What it is |
+| --- | --- |
+| [desqcon-incident-problem-management-template.xlsx](desqcon-incident-problem-management-template.xlsx) | Excel workbook with a priority matrix, incident log, problem log and a live KPI summary (SLA attainment, time to resolve, reopen rate, repeat incidents). |
+| [Software-Audit-Readiness-Checklist.docx](Software-Audit-Readiness-Checklist.docx) / [PDF](Software-Audit-Readiness-Checklist.pdf) | 45 checks in 7 areas to test whether your software license position will hold up, plus a scoring guide and a first 10 days playbook for an audit notice. |
+
+Browse the full set of toolkits at [desqcon.com/toolkits](https://desqcon.com/toolkits/).
 
 ## How to use
 
