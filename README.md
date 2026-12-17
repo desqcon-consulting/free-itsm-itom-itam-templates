@@ -11,6 +11,9 @@ Desqcon is a vendor-neutral consultancy. These files do not depend on any one to
 | [desqcon-incident-problem-management-template.xlsx](desqcon-incident-problem-management-template.xlsx) | Excel workbook with a priority matrix, incident log, problem log and a live KPI summary (SLA attainment, time to resolve, reopen rate, repeat incidents). |
 | [Software-Audit-Readiness-Checklist.docx](Software-Audit-Readiness-Checklist.docx) / [PDF](Software-Audit-Readiness-Checklist.pdf) | 45 checks in 7 areas to test whether your software license position will hold up, plus a scoring guide and a first 10 days playbook for an audit notice. |
 | [desqcon-itom-maturity-scorecard.xlsx](desqcon-itom-maturity-scorecard.xlsx) | Score 20 ITOM statements from 0 to 5 across five domains (discovery, monitoring, event management and AIOps, automation, governance) and get a maturity level per domain automatically. |
+| [desqcon-itsm-maturity-scorecard.xlsx](desqcon-itsm-maturity-scorecard.xlsx) | Score your ITSM practices from 0 to 5 and get a maturity level for each domain automatically. |
+| [desqcon-sam-maturity-scorecard.xlsx](desqcon-sam-maturity-scorecard.xlsx) | Score software asset management practices (licenses, entitlements, audit risk) and see your level per domain. |
+| [desqcon-ham-maturity-scorecard.xlsx](desqcon-ham-maturity-scorecard.xlsx) | Score hardware asset management practices from purchase to disposal and see your level per domain. |
 
 Browse the full set of toolkits at [desqcon.com/toolkits](https://desqcon.com/toolkits/).
 
